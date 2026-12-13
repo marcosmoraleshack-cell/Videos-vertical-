@@ -1,0 +1,9 @@
+{
+  "width": 1080,
+  "height": 1350,
+  "fps": 30,
+  "scenes": [
+    {"image":"planet.ppm", "duration":2, "caption":"¿Y si la Tierra dejara de girar?", "motion":"in"},
+    {"image":"orbit.ppm", "duration":2, "caption":"Una historia visual creada con código abierto.", "motion":"out"}
+  ]
+}
